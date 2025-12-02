@@ -103,34 +103,7 @@
 
     </div>
 
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const countSpan = document.getElementById('count');
-
-        const totalItems = 12;
-
-
-        function saveState(e) {
-            localStorage.setItem(e.target.id, e.target.checked);
-            updateProgress();
-        }
-
-
-        function loadState() {
-            checkboxes.forEach(box => {
-                const saved = localStorage.getItem(box.id);
-                if (saved === 'true') {
-                    box.checked = true;
-                }
-                box.addEventListener('change', saveState);
-            });
-            updateProgress();
-        }
-
-        // Inicia
-        loadState();
-    </script>
-
+    <script src="script.js"></script>
 </div>
 </body>
 </html>
